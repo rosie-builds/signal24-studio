@@ -8,7 +8,7 @@ content studio: commercials, music videos, brand films, post and colour.
 
 ## Live
 
-- Site: https://signal24-studio.vercel.app
+- Site: https://signal24-bice.vercel.app
 
 ## What is in it
 
